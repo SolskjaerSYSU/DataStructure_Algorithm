@@ -7,10 +7,7 @@ using ull = unsigned long long;
 const int CAP = 10e6 + 5;
 ull stk[CAP];
 
-void push(int x)
-{
 
-}
 
 int main()
 {
@@ -53,9 +50,9 @@ int main()
             }
             else if (op == "query")
             {
-                //空栈不能访问栈顶元素
                 if (top == 0)
                 {
+                    //空栈不能访问栈顶元
                     cout << "Anguei!\n";
                 }
                 else
